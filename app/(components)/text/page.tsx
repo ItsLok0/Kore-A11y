@@ -1,6 +1,7 @@
 import { Text } from '@/app/ui/components/text';
 import { Heading } from '@/app/ui/components/heading';
 import type { Metadata } from 'next';
+import { A11yReference } from '../_components/A11yReference';
 
 export const metadata: Metadata = {
   title: 'Système Typographique',
@@ -201,33 +202,32 @@ export default function TypographyDemoPage() {
         </section>
 
         {/* ── A11Y ── */}
-        <section className="rounded-2xl border border-border-subtle bg-primary-subtle p-6 sm:p-8">
-          <Heading as="h2" level={4} className="mb-4 italic text-primary">
-            Note accessibilité
-          </Heading>
-          <div className="grid gap-8 md:grid-cols-2">
-            <div className="space-y-2">
-              <Text className="text-sm font-bold underline">
-                Unités relatives
-              </Text>
-              <Text variant="small">
-                Toutes les tailles utilisent des unités <Text as="span" variant="code">rem</Text>,
-                respectant le redimensionnement du texte défini par l'utilisateur
-                dans les préférences du navigateur.
-              </Text>
-            </div>
-            <div className="space-y-2">
-              <Text className="text-sm font-bold underline">
-                Structure de document
-              </Text>
-              <Text variant="small">
-                La séparation <Text as="span" variant="code">as</Text> / <Text as="span" variant="code">level</Text>{' '}
-                garantit une hiérarchie de titres cohérente dans le DOM,
-                essentielle pour la navigation au lecteur d'écran.
-              </Text>
-            </div>
-          </div>
-        </section>
+        <A11yReference
+          keyboard={[
+            { keys: "Aucune", action: "`Heading` et `Text` ne sont pas interactifs : aucun arrêt de tabulation, aucune touche propre. Un titre reste atteignable par la navigation par titres du lecteur d'écran (touche H sous NVDA et JAWS), pas par Tab." },
+          ]}
+          aria={[
+            { name: "Heading : as", description: "`as` choisit la balise réelle (`h1` à `h6`) et donc le niveau annoncé. Test : `as=\"h2\"` donne un titre de niveau 2 quel que soit `level`." },
+            { name: "Heading : level", description: "`level` ne change que le style (taille, graisse). Sans `level`, le style suit `as`. Aucun effet sur l'arbre d'accessibilité (test : classe `text-4xl` sur un `h3`)." },
+            { name: "Heading : as=\"span\"", description: "Un `span` n'est pas un titre : il n'apparaît pas dans le plan du document (test). Utile pour un titre purement visuel, mais à ne pas confondre avec un vrai titre." },
+            { name: "Text : balise par défaut", description: "`p` pour body, lead et small ; `span` pour caption ; `code` pour code (test). `as` change la balise sans changer le style (test) : `label` + `htmlFor` fonctionne comme un vrai label (test existant)." },
+          ]}
+          wcag={[
+            { criterion: "1.3.1 Info et relations", level: "A", how: "La structure est dans la balise (`h1`…`h6`, `p`, `label`), pas dans le style. Le plan de cette page est H1 > H2 > H3 sans saut (mesuré)." },
+            { criterion: "2.4.6 En-têtes et étiquettes", level: "AA", how: "Les titres de la page sont descriptifs ; c'est à l'intégrateur de le garantir, le composant ne le contrôle pas." },
+            { criterion: "1.4.3 Contraste (minimum)", level: "AA", how: "Mesuré dans Chromium sur cette page : texte principal 17,74, secondaire 7,56, `lead` en primaire 9,03, `code` 8,88, `caption` primaire 8,09, `caption` en `text-text-muted` 6,36 ; tous au-dessus de 4,5." },
+            { criterion: "1.4.4 Redimensionnement du texte", level: "AA", how: "Tailles en `rem` : avec la taille de police racine à 200 %, le h1 passe de 48 à 96 px et les paragraphes doublent aussi, sans défilement horizontal (mesuré)." },
+            { criterion: "1.4.10 Redistribution", level: "AA", how: "Pas de défilement horizontal à 320 px de large (mesuré)." },
+            { criterion: "3.1.1 Langue de la page", level: "A", how: "`<html lang=\"fr\">` (mesuré). Un passage dans une autre langue demande un attribut `lang` à poser sur l'élément." },
+          ]}
+          limits={[
+            "Rien ne vérifie la hiérarchie des titres : `as` est laissé à l'intégrateur, rien n'empêche un `h1` suivi d'un `h4`. La prop `level` aide à tenir la maquette sans sauter de niveau, mais ne le garantit pas.",
+            "`as` est obligatoire dans le type de `Heading` mais le code prévoit `span` par défaut : un oubli (en JavaScript) donne un titre qui n'en est pas un.",
+            "`Text as=\"label\"` ne vérifie pas que `htmlFor` cible un élément existant : le `label` de la démo Polymorphisme (`htmlFor=\"demo\"`) ne pointe vers rien (mesuré). À corriger dans la démo.",
+            "Espacement du texte (WCAG 1.4.12) et contrastes des variantes avec d'autres couleurs passées en `className` : non vérifiés.",
+            "Test manuel avec lecteur d'écran (navigation par titres, lecture du label) : à faire.",
+          ]}
+        />
 
       </div>
     </div>
