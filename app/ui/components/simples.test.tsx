@@ -15,6 +15,23 @@ describe('Heading', () => {
     expect(screen.getByRole('heading', { level: 2, name: 'Titre' })).toBeInTheDocument();
     expect(await axe(container)).toHaveNoViolations();
   });
+
+  it.each([1, 2, 3, 4, 5, 6] as const)('as="h%i" donne un titre de ce niveau, quel que soit le style', (n) => {
+    render(<Heading as={`h${n}` as 'h1'} level={n === 6 ? 1 : 6}>Titre</Heading>);
+    expect(screen.getByRole('heading', { level: n, name: 'Titre' })).toBeInTheDocument();
+  });
+
+  it('level ne change que le style : un h3 avec level={1} garde le niveau 3', () => {
+    render(<Heading as="h3" level={1}>Titre</Heading>);
+    const heading = screen.getByRole('heading', { level: 3 });
+    expect(heading).toHaveClass('text-4xl');
+  });
+
+  it('as="span" ne crée pas de titre dans le plan du document', () => {
+    render(<Heading as="span">Titre visuel</Heading>);
+    expect(screen.queryByRole('heading')).not.toBeInTheDocument();
+    expect(screen.getByText('Titre visuel').tagName).toBe('SPAN');
+  });
 });
 
 describe('Text', () => {
@@ -27,6 +44,27 @@ describe('Text', () => {
     );
     expect(screen.getByLabelText('Prénom')).toBeInTheDocument();
     expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it('choisit une balise par défaut selon la variante, et `as` la remplace sans changer le style', () => {
+    render(
+      <>
+        <Text variant="body">corps</Text>
+        <Text variant="lead">intro</Text>
+        <Text variant="small">petit</Text>
+        <Text variant="caption">légende</Text>
+        <Text variant="code">code</Text>
+        <Text variant="caption" as="figcaption">figure</Text>
+      </>,
+    );
+    expect(screen.getByText('corps').tagName).toBe('P');
+    expect(screen.getByText('intro').tagName).toBe('P');
+    expect(screen.getByText('petit').tagName).toBe('P');
+    expect(screen.getByText('légende').tagName).toBe('SPAN');
+    expect(screen.getByText('code').tagName).toBe('CODE');
+    const figure = screen.getByText('figure');
+    expect(figure.tagName).toBe('FIGCAPTION');
+    expect(figure).toHaveClass('uppercase'); // le style de la variante caption est conservé
   });
 });
 
