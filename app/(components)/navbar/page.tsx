@@ -276,7 +276,7 @@ export default function NavbarDemoPage() {
           ]}
           aria={[
             { name: "nav aria-label", description: "Deux `nav` : « Navigation principale » (visible dès `md`) et « Navigation principale mobile ». L'autre est en `display: none` selon la largeur, donc un seul est exposé à la fois (mesuré à 1280 px)." },
-            { name: "Bouton de sous-menu", description: "Vrai `<button>` avec `aria-expanded` et `aria-controls` vers la liste (test). La liste fermée est `inert` et `hidden`. Pas de `role=\"menu\"` : volontaire, ce n'est pas un menu d'application." },
+            { name: "Bouton de sous-menu", description: "Vrai `<button>` avec `aria-expanded` et `aria-controls` vers la liste, dont l'`id` vient de `useId` (unique même avec deux menus montés, test). La liste fermée est `inert` et `hidden`. Pas de `role=\"menu\"` : volontaire, ce n'est pas un menu d'application." },
             { name: "Burger", description: "`aria-label` « Ouvrir / Fermer le menu de navigation » selon l'état, `aria-expanded`, `aria-controls=\"mobile-menu\"`, icône SVG `aria-hidden`. Le `span` sr-only « Menu » est écrasé par l'`aria-label` : redondant. Couvert par un test." },
             { name: "Panneau mobile", description: "`inert` + `aria-hidden` quand il est fermé, retirés à l'ouverture (test, mesuré). `inert` suffit à retirer les liens du clavier ; `aria-hidden` est redondant." },
             { name: "aria-current=\"page\"", description: "Sur le lien de la page courante, dans un sous-menu comme au premier niveau (test). Le bouton d'un sous-menu qui contient la page courante est seulement coloré et souligné : l'état n'est pas exposé aux technologies d'assistance." },
@@ -291,7 +291,6 @@ export default function NavbarDemoPage() {
             { criterion: "1.4.10 Redistribution", level: "AA", how: "Pas de défilement horizontal à 320 px (mesuré)." },
           ]}
           limits={[
-            "Les `id` des sous-menus (`dropdown-atomes`, etc.) sont en double, car `NavLinks` est monté deux fois (desktop et mobile) : `aria-controls` du bouton mobile pointe vers la liste du menu desktop (mesuré). À corriger, par exemple avec `useId`.",
             "La liste interne porte aussi `aria-label=\"Navigation principale\"`, comme son `nav` : le nom est redondant (déduit du code).",
             "À l'ouverture du menu mobile, le focus reste sur le burger : il n'est pas déplacé vers le premier lien (mesuré).",
             "Échap avec un sous-menu ouvert dans le menu mobile ferme les deux d'un coup (mesuré).",

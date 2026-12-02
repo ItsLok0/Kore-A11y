@@ -51,6 +51,19 @@ describe('Navbar (menu mobile)', () => {
     expect(last).toHaveFocus(); // et dans l'autre sens
   });
 
+  it('n’a aucun id en double : menu desktop et menu mobile ont chacun leur sous-menu', () => {
+    const { container } = render(<Navbar />);
+    const ids = [...container.querySelectorAll('[id]')].map((el) => el.id);
+    expect(new Set(ids).size).toBe(ids.length);
+
+    // chaque bouton de sous-menu contrôle une liste de son propre bloc de navigation
+    container.querySelectorAll('nav').forEach((nav) => {
+      nav.querySelectorAll('button[aria-controls]').forEach((btn) => {
+        expect(nav.querySelector(`[id="${btn.getAttribute('aria-controls')}"]`)).not.toBeNull();
+      });
+    });
+  });
+
   it('n’a aucune violation d’accessibilité (axe), menu fermé', async () => {
     const { container } = render(<Navbar />);
     expect(await axe(container)).toHaveNoViolations();

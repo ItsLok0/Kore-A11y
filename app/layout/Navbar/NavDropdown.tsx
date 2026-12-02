@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, useId } from 'react';
 import { usePathname } from 'next/navigation';
 import { NavItem } from './nav-data';
 import { Button } from '@/app/ui/components/Button/button';
@@ -44,7 +44,8 @@ export function NavDropdown({ item, onClickLink }: NavDropdownProps) {
     };
   }, [isOpen]);
 
-  const menuId = `dropdown-${item.label.toLowerCase().replace(/\s+/g, '-')}`;
+  // useId : unique par instance (NavLinks est monté deux fois, desktop et mobile)
+  const menuId = useId();
   const isChildActive = item.children?.some((child) => pathname === child.href);
   const underline = "after:absolute after:left-2 after:right-2 after:bottom-0.5 after:h-0.5 after:bg-primary after:rounded-full";
   const hoverUnderline = `${underline} after:scale-x-0 hover:after:scale-x-100 focus-visible:after:scale-x-100`;
