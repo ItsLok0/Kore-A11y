@@ -21,7 +21,8 @@
 | `<Tooltip>`, `<Popover>` | ✅ Disponible, testé (axe, ARIA, clavier) |
 | `<Badge>`, `<StatusIndicator>`, `<Card>` | ✅ Disponible, testé (axe, ARIA, clavier) |
 | `<Breadcrumbs>`, `<NavDropdown>`, `<SkipLink>` | ✅ Disponible, testé (axe, ARIA, clavier) |
-| `<Select>`, `<Toast>` | 🔲 À venir |
+| `<Toast>` (`ToastProvider`, `useToast`) | ✅ Disponible, testé (axe, ARIA, clavier) |
+| `<Select>` | 🔲 À venir |
 
 Les tests automatiques ne remplacent pas un test manuel au clavier et au lecteur d'écran : celui-ci reste à faire (voir la roadmap).
 
@@ -93,7 +94,7 @@ Chaque composant testé vérifie :
 - le nom accessible et les attributs ARIA (`aria-expanded`, `aria-invalid`, `aria-describedby`, `aria-busy`...) ;
 - l'usage au clavier (Entrée, Espace).
 
-Composants couverts : Button, ButtonLink, Input, TextArea, Checkbox, CheckboxGroup, Accordion, Tab, Modal, Tooltip, Popover, Badge, StatusIndicator, Card, Heading, Text, Breadcrumbs, NavDropdown, SkipLink. Une CI GitHub Actions les lance à chaque pull request.
+Composants couverts : Button, ButtonLink, Input, TextArea, Checkbox, CheckboxGroup, Accordion, Tab, Modal, Tooltip, Popover, Badge, StatusIndicator, Card, Toast, Heading, Text, Breadcrumbs, NavDropdown, SkipLink. Une CI GitHub Actions les lance à chaque pull request.
 
 **Limites à connaître** : les tests automatiques (jsdom + axe) ne détectent qu'une partie des problèmes. Ils ne remplacent pas un test manuel au clavier et avec un lecteur d'écran (NVDA, VoiceOver). Le comportement du Tooltip « survolable » (WCAG 1.4.13, `safePolygon`) se vérifie à la souris, jsdom n'ayant pas de géométrie.
 
@@ -120,7 +121,8 @@ Projet réalisé en autonomie avec une approche **SCRUM allégée** :
 
 - [x] Composants de base (Text, Heading, Button, Input, Textarea)
 - [x] Composants complexes (Modal, Accordion, Tab, Tooltip, Popover...)
-- [ ] Composants Select et Toast
+- [x] Composant Toast
+- [ ] Composant Select
 - [ ] Page de documentation par composant
 - [x] Tests automatisés accessibilité (Vitest + vitest-axe) sur tous les composants existants (axe + ARIA + clavier)
 - [ ] Test manuel lecteur d'écran (NVDA / VoiceOver) sur chaque composant
