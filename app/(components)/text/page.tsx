@@ -160,14 +160,17 @@ export default function TypographyDemoPage() {
               <Text variant="small" className="italic">
                 Rendu <Text as="span" variant="code">&lt;label&gt;</Text>
               </Text>
-              <Text
-                variant="body"
-                as="label"
-                htmlFor="demo"
-                className="cursor-pointer font-bold underline decoration-primary"
-              >
-                Cliquez-moi (Label)
-              </Text>
+              <div className="flex items-center gap-3">
+                <input id="demo" type="checkbox" className="size-5 accent-primary" />
+                <Text
+                  variant="body"
+                  as="label"
+                  htmlFor="demo"
+                  className="cursor-pointer font-bold underline decoration-primary"
+                >
+                  Cliquez-moi (Label)
+                </Text>
+              </div>
             </div>
             <div className="flex flex-col gap-3 rounded-2xl border border-dashed border-border-subtle p-6">
               <Text variant="small" className="italic">
