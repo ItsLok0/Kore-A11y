@@ -4,6 +4,13 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Relance manuelle (onglet Actions > Tests > Run workflow) si un événement est perdu
+  workflow_dispatch:
+
+# Sur une PR, un nouveau push annule le run devenu obsolète (sur main, chaque run va au bout)
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   test:
