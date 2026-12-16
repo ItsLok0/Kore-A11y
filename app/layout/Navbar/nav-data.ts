@@ -26,6 +26,7 @@ export const LINKS: NavItem[] = [
       { label: 'Onglets', href: '/tab' },
       { label: 'Tooltip & Popover', href: '/tooltip_&_popover' },
       { label: 'Breadcrumb', href: '/breadcrumb' },
+      { label: 'Toast', href: '/toast' },
     ],
   },
   {
