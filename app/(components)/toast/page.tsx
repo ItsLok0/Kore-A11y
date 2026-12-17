@@ -24,6 +24,7 @@ export default function ToastPage() {
         </div>
 
         <div className="flex w-full max-w-4xl flex-col gap-16">
+          {/* ── SECTION 1 : VARIANTES ── */}
           <section className="flex flex-col gap-8 border-b pb-12">
             <div className="space-y-1">
               <Heading as="h2" level={2}>Variantes</Heading>
@@ -32,35 +33,44 @@ export default function ToastPage() {
                 (pause au survol et au focus). L’erreur interrompt la lecture et reste jusqu’à sa fermeture.
               </Text>
             </div>
-            <div className="rounded-3xl bg-primary-subtle p-6 sm:p-8">
+            <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
               <ToastVariantsDemo />
             </div>
           </section>
 
+          {/* ── SECTION 2 : CAS D'USAGE ── */}
           <section className="flex flex-col gap-8 border-b pb-12">
             <div className="space-y-1">
-              <Heading as="h2" level={2}>Avec une action</Heading>
+              <Heading as="h2" level={2}>Cas d’usage</Heading>
               <Text variant="small">
-                Un toast avec action ne disparaît jamais seul : il faut pouvoir l’atteindre au clavier.
-                Appuyez sur <kbd><Text as="span" variant="code">F8</Text></kbd> pour aller aux notifications,
-                puis sur <kbd><Text as="span" variant="code">Échap</Text></kbd> pour fermer.
+                Scénarios concrets d’intégration dans une interface réelle.
               </Text>
             </div>
-            <div className="rounded-3xl bg-primary-subtle p-6 sm:p-8">
-              <ToastActionDemo />
-            </div>
-          </section>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
 
-          <section className="flex flex-col gap-8 border-b pb-12">
-            <div className="space-y-1">
-              <Heading as="h2" level={2}>Plusieurs toasts</Heading>
-              <Text variant="small">
-                Chaque toast est ajouté à la région : deux messages simultanés sont tous les deux lus, aucun n’écrase
-                l’autre.
-              </Text>
-            </div>
-            <div className="flex justify-center rounded-3xl bg-primary-subtle p-6 sm:p-8">
-              <ToastBurstDemo />
+              <div className="flex flex-col gap-3 rounded-2xl border border-border-subtle bg-bg-surface p-6">
+                <Text variant="caption" className="font-bold text-text-muted">
+                  Avec une action
+                </Text>
+                <ToastActionDemo />
+                <Text variant="small" className="text-text-muted">
+                  Un toast avec action ne disparaît jamais seul : il faut pouvoir l’atteindre au clavier.
+                  Appuyez sur <kbd><Text as="span" variant="code">F8</Text></kbd> pour aller aux notifications,
+                  puis sur <kbd><Text as="span" variant="code">Échap</Text></kbd> pour fermer.
+                </Text>
+              </div>
+
+              <div className="flex flex-col gap-3 rounded-2xl border border-border-subtle bg-bg-surface p-6">
+                <Text variant="caption" className="font-bold text-text-muted">
+                  Plusieurs toasts
+                </Text>
+                <ToastBurstDemo />
+                <Text variant="small" className="text-text-muted">
+                  Chaque toast est ajouté à la région : deux messages simultanés sont tous les deux lus, aucun
+                  n’écrase l’autre.
+                </Text>
+              </div>
+
             </div>
           </section>
 

@@ -76,7 +76,7 @@ export function ToastActionDemo() {
       ) : (
         <ul className="flex flex-col gap-2">
           {items.map((name) => (
-            <li key={name} className="flex items-center justify-between gap-3 rounded-lg bg-bg-surface p-3">
+            <li key={name} className="flex items-center justify-between gap-3 rounded-lg border border-border-subtle p-3">
               <Text as="span" variant="small">{name}</Text>
               <Button variant="outline" size="sm" onClick={() => remove(name)} aria-label={`Supprimer ${name}`}>
                 Supprimer
@@ -96,6 +96,7 @@ export function ToastBurstDemo() {
   return (
     <Button
       variant="outline"
+      className="self-start"
       onClick={() => {
         toast({ variant: 'info', title: 'Import démarré' });
         toast({ variant: 'success', title: '3 fichiers importés' });
