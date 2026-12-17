@@ -9,7 +9,7 @@ Bibliothèque de composants React accessibles (WCAG 2.2 / RGAA). Next.js 16, Rea
 - `pnpm dev` : serveur de dev ; `pnpm build` : build
 - `pnpm test` : tests une fois ; `pnpm test:watch` : en continu
 - `pnpm lint` : ESLint (jsx-a11y)
-- `pnpm test:e2e` : scan axe de chaque page du menu dans Chromium (Playwright, `e2e/`). Lance `pnpm dev` si aucun serveur ne tourne ; en CI, contre `pnpm build` + `pnpm start`.
+- `pnpm test:e2e` : scan axe de chaque page du menu, puis des états ouverts (modale, menus, popover, accordéons, toasts, erreurs), dans Chromium (Playwright, `e2e/`). Lance `pnpm dev` si aucun serveur ne tourne ; en CI, contre `pnpm build` + `pnpm start`.
 
 ## Structure
 - `app/ui/components/<Composant>/` : composant + son `*.test.tsx` à côté. Quelques composants simples sont à plat dans `app/ui/components/`.
