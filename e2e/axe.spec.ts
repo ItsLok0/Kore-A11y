@@ -3,10 +3,9 @@ import AxeBuilder from '@axe-core/playwright';
 import { LINKS } from '../app/layout/Navbar/nav-data';
 
 // Toutes les pages du menu : une nouvelle page de démo est scannée dès qu'elle y est ajoutée.
-const pages = LINKS.flatMap((item) => (item.children ? item.children : [item])).map(({ label, href }) => ({
-  label,
-  href: href!,
-}));
+const pages: { label: string; href: string }[] = LINKS.flatMap((item) =>
+  item.children ?? (item.href ? [{ label: item.label, href: item.href }] : []),
+);
 
 // Mêmes règles que les vérifications manuelles des chantiers précédents.
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
