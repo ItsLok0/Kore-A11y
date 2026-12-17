@@ -12,6 +12,7 @@ export const LINKS: NavItem[] = [
       { label: 'Bouton', href: '/button' },
       { label: 'Typographie', href: '/text' },
       { label: 'Champs de saisie', href: '/input' },
+      { label: 'Select', href: '/select' },
       { label: 'Checkbox', href: '/checkbox' },
       { label: 'Badge', href: '/badge' },
       { label: 'Status Indicator', href: '/statusIndicator' },
