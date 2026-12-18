@@ -140,7 +140,7 @@ export default function AccordionDemoPage() {
               via la prop <Text as="span" variant="code">defaultOpen</Text>.
             </Text>
           </div>
-          <div className="rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Accordion sections={formulaireSections} headingLevel='h3' />
           </div>
         </section>
@@ -156,7 +156,7 @@ export default function AccordionDemoPage() {
               pour illustrer un usage FAQ.
             </Text>
           </div>
-          <div className="rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Accordion sections={faqSections} headingLevel='h3' />
           </div>
         </section>

@@ -33,7 +33,7 @@ export default function InputDemoPage() {
               La taille <Text as="span" variant="code">md</Text> est celle par défaut.
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Input label="Petit (sm)" size="sm" placeholder="Rechercher..." type="search" />
             <Input label="Standard (md)" size="md" placeholder="Jean Dupont" />
             <Input label="Grand (lg)" size="lg" placeholder="06 12 34 56 78" type="tel" />
@@ -51,7 +51,7 @@ export default function InputDemoPage() {
               couverts par des composants dédiés.
             </Text>
           </div>
-          <div className="grid grid-cols-1 gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:grid-cols-2 sm:p-8">
+          <div className="grid grid-cols-1 gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:grid-cols-2 sm:p-8">
             <Input label="Texte" type="text" placeholder="Jean Dupont" />
             <Input label="Email" type="email" placeholder="jean@exemple.fr" />
             <Input label="Mot de passe" type="password" placeholder="••••••••" />

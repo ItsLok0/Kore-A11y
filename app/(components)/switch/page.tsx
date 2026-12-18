@@ -32,7 +32,7 @@ export default function SwitchDemoPage() {
               immédiat. La pastille change de côté : l'état ne dépend pas de la couleur.
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Switch label="Notifications par e-mail" />
             <Switch label="Sauvegarde dans le cloud" defaultChecked />
             <Switch

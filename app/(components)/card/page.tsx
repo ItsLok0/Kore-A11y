@@ -39,7 +39,7 @@ export default function CardDemoPage() {
               informative. Aucun élément interactif, le titre est un simple texte.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Titre de la carte"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5"
@@ -64,7 +64,7 @@ export default function CardDemoPage() {
               Un seul élément est focusable à la touche Tab, le titre.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Introduction à l'accessibilité"
               href="/accessibilite"
@@ -100,7 +100,7 @@ export default function CardDemoPage() {
               du lien principal. Chaque action est indépendante au clavier et à la souris.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
 
             {/* Card avec bouton favoris */}
             <Card
@@ -168,7 +168,7 @@ export default function CardDemoPage() {
               de la page).
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             {(['h2', 'h3', 'h4', 'h5', 'h6'] as const).map((level) => (
               <Card
                 key={level}
@@ -199,7 +199,7 @@ export default function CardDemoPage() {
               sans JavaScript.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Focusez ce titre avec Tab"
               href="/"

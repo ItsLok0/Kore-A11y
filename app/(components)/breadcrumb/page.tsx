@@ -34,7 +34,7 @@ export default function BreadcrumbDemoPage() {
               aucune donnée simulée.
             </Text>
           </div>
-          <div className="rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Text variant="caption" className="mb-4 block font-bold text-text-muted">
               Rendu actuel
             </Text>
