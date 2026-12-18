@@ -31,7 +31,7 @@ export default function CardDemoPage() {
       <div className="flex w-full max-w-4xl flex-col gap-16">
 
         {/* ── SECTION 1 : CARD STATIQUE ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="card-statique" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Card statique</Heading>
             <Text variant="small">
@@ -53,7 +53,7 @@ export default function CardDemoPage() {
         </section>
 
         {/* ── SECTION 2 : CARD AVEC LIEN (REDUNDANT CLICK) ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="card-interactive" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Card interactive — Redundant Click</Heading>
             <Text variant="small">
@@ -67,7 +67,7 @@ export default function CardDemoPage() {
           <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Introduction à l'accessibilité"
-              href="/accessibilite"
+              href="#card-interactive"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -77,7 +77,7 @@ export default function CardDemoPage() {
             </Card>
             <Card
               title="Guide RGAA 4.1"
-              href="/rgaa"
+              href="#card-interactive"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -90,7 +90,7 @@ export default function CardDemoPage() {
         </section>
 
         {/* ── SECTION 3 : CARD AVEC ACTIONS SECONDAIRES ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="card-actions" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Actions secondaires</Heading>
             <Text variant="small">
@@ -105,7 +105,7 @@ export default function CardDemoPage() {
             {/* Card avec bouton favoris */}
             <Card
               title="Bonnes pratiques WCAG 2.2"
-              href="/wcag"
+              href="#card-actions"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -130,7 +130,7 @@ export default function CardDemoPage() {
             {/* Card avec bouton danger */}
             <Card
               title="Rapport d'audit automatisé"
-              href="/audit"
+              href="#card-actions"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -157,7 +157,7 @@ export default function CardDemoPage() {
         </section>
 
         {/* ── SECTION 4 : NIVEAUX DE TITRE ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="card-niveaux" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Niveaux de titre</Heading>
             <Text variant="small">
@@ -173,7 +173,7 @@ export default function CardDemoPage() {
               <Card
                 key={level}
                 title={`Titre rendu en <${level}>`}
-                href="/"
+                href="#card-niveaux"
                 titleLevel={level}
                 className="rounded-lg border border-border-subtle bg-bg-surface p-4"
               >
@@ -186,7 +186,7 @@ export default function CardDemoPage() {
         </section>
 
         {/* ── SECTION 5 : FOCUS VISIBLE ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="card-focus" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Focus visible</Heading>
             <Text variant="small">
@@ -202,7 +202,7 @@ export default function CardDemoPage() {
           <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Focusez ce titre avec Tab"
-              href="/"
+              href="#card-focus"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5"
             >
               <Text variant="small" className="text-text-secondary">
@@ -212,7 +212,7 @@ export default function CardDemoPage() {
             </Card>
             <Card
               title="Puis celui-ci"
-              href="/"
+              href="#card-focus"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5"
             >
               <Text variant="small" className="text-text-secondary">
