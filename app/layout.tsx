@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import "@/app/globals.css";
+// Le CSS de Font Awesome est chargé avec la page (et non injecté par JS après l'hydratation) :
+// sans cela, les icônes SVG s'affichent sans taille au premier rendu puis sautent (CLS).
+import { config } from "@fortawesome/fontawesome-svg-core";
 import SkipLink from "@/app/layout/skip-link";
 import { open_sans } from "@/app/ui/fonts";
 import Header from "./layout/header";
 import React from "react";
 import ServerBreadcrumbs from "./ui/components/Breadcrumb/Breadcrumbs";
+
+config.autoAddCss = false;
 
 export const metadata: Metadata = {
   title: {
