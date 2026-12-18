@@ -189,11 +189,11 @@ export default function ButtonDemoPage() {
               <div className="flex flex-wrap gap-3">
                 <ButtonLink href="#buttonlink" variant="outline" size="md">
                   <FontAwesomeIcon icon={faHouse} aria-hidden="true" />
-                  Accueil
+                  Début de la section
                 </ButtonLink>
-                <ButtonLink href="#buttonlink" variant="ghost" size="md">
+                <ButtonLink href="#button-vs-buttonlink" variant="ghost" size="md">
                   <FontAwesomeIcon icon={faBookOpen} aria-hidden="true" />
-                  Typographie
+                  Button vs ButtonLink
                 </ButtonLink>
               </div>
               <Text variant="small" className="text-text-muted">
