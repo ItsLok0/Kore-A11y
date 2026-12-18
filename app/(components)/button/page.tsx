@@ -36,7 +36,7 @@ export default function ButtonDemoPage() {
       <div className="flex w-full max-w-4xl flex-col gap-16">
 
         {/* ── SECTION 1 : VARIANTS ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-variants" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Variants</Heading>
             <Text variant="small">
@@ -52,12 +52,12 @@ export default function ButtonDemoPage() {
             <Button variant="success">Success</Button>
             <Button variant="outline">Outline</Button>
             <Button variant="ghost">Ghost</Button>
-            <ButtonLink href="#" variant="link">Link</ButtonLink>
+            <ButtonLink href="#button-variants" variant="link">Link</ButtonLink>
           </div>
         </section>
 
         {/* ── SECTION 2 : TAILLES ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-tailles" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Tailles</Heading>
             <Text variant="small">
@@ -75,7 +75,7 @@ export default function ButtonDemoPage() {
         </section>
 
         {/* ── SECTION 3 : AVEC ICÔNES ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-icones" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Avec icônes</Heading>
             <Text variant="small">
@@ -101,7 +101,7 @@ export default function ButtonDemoPage() {
         </section>
 
         {/* ── SECTION 4 : ÉTATS ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-etats" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>États</Heading>
             <Text variant="small">
@@ -133,7 +133,7 @@ export default function ButtonDemoPage() {
         </section>
 
         {/* ── SECTION 5 : FULL WIDTH ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-pleine-largeur" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Pleine largeur</Heading>
             <Text variant="small">
@@ -149,7 +149,7 @@ export default function ButtonDemoPage() {
         </section>
 
         {/* ── SECTION 6 : BUTTONLINK ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="buttonlink" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>ButtonLink</Heading>
             <Text variant="small">
@@ -170,10 +170,10 @@ export default function ButtonDemoPage() {
                 Variants disponibles
               </Text>
               <div className="flex flex-wrap gap-3">
-                <ButtonLink href="#" variant="primary">Primary</ButtonLink>
-                <ButtonLink href="#" variant="outline">Outline</ButtonLink>
-                <ButtonLink href="#" variant="ghost">Ghost</ButtonLink>
-                <ButtonLink href="#" variant="link">Link</ButtonLink>
+                <ButtonLink href="#buttonlink" variant="primary">Primary</ButtonLink>
+                <ButtonLink href="#buttonlink" variant="outline">Outline</ButtonLink>
+                <ButtonLink href="#buttonlink" variant="ghost">Ghost</ButtonLink>
+                <ButtonLink href="#buttonlink" variant="link">Link</ButtonLink>
               </div>
               <Text variant="small" className="text-text-muted">
                 Tous les variants de <Text as="span" variant="code">Button</Text>{' '}
@@ -187,13 +187,13 @@ export default function ButtonDemoPage() {
                 Navigation interne
               </Text>
               <div className="flex flex-wrap gap-3">
-                <ButtonLink href="#" variant="outline" size="md">
+                <ButtonLink href="#buttonlink" variant="outline" size="md">
                   <FontAwesomeIcon icon={faHouse} aria-hidden="true" />
-                  Accueil
+                  Début de la section
                 </ButtonLink>
-                <ButtonLink href="#" variant="ghost" size="md">
+                <ButtonLink href="#button-vs-buttonlink" variant="ghost" size="md">
                   <FontAwesomeIcon icon={faBookOpen} aria-hidden="true" />
-                  Typographie
+                  Button vs ButtonLink
                 </ButtonLink>
               </div>
               <Text variant="small" className="text-text-muted">
@@ -209,7 +209,7 @@ export default function ButtonDemoPage() {
               </Text>
               <div className="flex flex-wrap gap-3">
                 <ButtonLink
-                  href="#"
+                  href="https://github.com/ItsLok0/Kore-A11y"
                   variant="primary"
                   external
                 >
@@ -217,7 +217,7 @@ export default function ButtonDemoPage() {
                   Voir sur GitHub
                 </ButtonLink>
                 <ButtonLink
-                  href="#"
+                  href="https://www.w3.org/TR/WCAG22/"
                   variant="outline"
                   external
                 >
@@ -239,13 +239,13 @@ export default function ButtonDemoPage() {
                 Tailles
               </Text>
               <div className="flex flex-wrap items-center gap-3">
-                <ButtonLink href="#" variant="outline" size="sm">
+                <ButtonLink href="#buttonlink" variant="outline" size="sm">
                   Small
                 </ButtonLink>
-                <ButtonLink href="#" variant="outline" size="md">
+                <ButtonLink href="#buttonlink" variant="outline" size="md">
                   Medium
                 </ButtonLink>
-                <ButtonLink href="#" variant="outline" size="lg">
+                <ButtonLink href="#buttonlink" variant="outline" size="lg">
                   Large
                 </ButtonLink>
               </div>
@@ -255,7 +255,7 @@ export default function ButtonDemoPage() {
         </section>
 
         {/* ── SECTION 7 : BUTTON VS BUTTONLINK ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-vs-buttonlink" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Button vs ButtonLink</Heading>
             <Text variant="small">
@@ -287,10 +287,10 @@ export default function ButtonDemoPage() {
                 ✓ ButtonLink / Navigation
               </Text>
               <div className="flex flex-wrap gap-3">
-                <ButtonLink href="#" variant="primary" iconRight={faArrowRight}>
+                <ButtonLink href="#button-vs-buttonlink" variant="primary" iconRight={faArrowRight}>
                   Commencer
                 </ButtonLink>
-                <ButtonLink href="#" variant="link">
+                <ButtonLink href="#button-vs-buttonlink" variant="link">
                   En savoir plus
                 </ButtonLink>
               </div>
@@ -305,7 +305,7 @@ export default function ButtonDemoPage() {
         </section>
 
         {/* ── CAS D'USAGE ── */}
-        <section className="flex flex-col gap-8 border-b pb-12">
+        <section id="button-cas-usage" className="flex flex-col gap-8 border-b pb-12">
           <div className="space-y-1">
             <Heading as="h2" level={2}>Cas d'usage</Heading>
             <Text variant="small">
@@ -340,7 +340,7 @@ export default function ButtonDemoPage() {
               </Text>
               <div className="flex flex-wrap gap-3">
                 <ButtonLink
-                  href="#"
+                  href="https://github.com/ItsLok0/Kore-A11y"
                   variant="primary"
                   size="md"
                   external
@@ -348,7 +348,7 @@ export default function ButtonDemoPage() {
                 >
                   Voir sur GitHub
                 </ButtonLink>
-                <ButtonLink href="#" variant="outline" size="md" iconOnly={faHouse} ariaLabel="Accueil"/>
+                <ButtonLink href="#button-cas-usage" variant="outline" size="md" iconOnly={faHouse} ariaLabel="Début de la section"/>
               </div>
             </div>
 
