@@ -114,7 +114,7 @@ export const Modal = forwardRef<HTMLDialogElement, ModalProps>(
                 aria-describedby={description ? `${id}-desc` : undefined}
                 className={cn(
                     "fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2",
-                    "bg-surface rounded-lg shadow-lg p-6 ",
+                    "bg-bg-surface rounded-lg shadow-lg p-6 ",
                     className
                 )}
             >

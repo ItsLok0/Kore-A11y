@@ -35,7 +35,7 @@ export default function BadgeDemoPage() {
               sans reposer uniquement sur la couleur.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Badge variant="success">Succès</Badge>
             <Badge variant="danger">Erreur</Badge>
             <Badge variant="warning">Avertissement</Badge>
@@ -54,7 +54,7 @@ export default function BadgeDemoPage() {
             </Text>
           </div>
 
-          <div className="flex flex-wrap gap-6 p-6 sm:p-8 bg-bg-subtle/30 rounded-3xl border border-border-subtle justify-center items-center">
+          <div className="flex flex-wrap gap-6 p-6 sm:p-8 bg-bg-surface rounded-3xl border border-border-subtle justify-center items-center">
             <div className="flex flex-col items-center gap-2">
               <Badge variant="success" srText="Déploiement réussi" icon={faRocket} />
               <Text variant="caption" className="text-text-muted">Déploiement</Text>
@@ -76,7 +76,7 @@ export default function BadgeDemoPage() {
             <Heading as="h2" level={2}>Icône personnalisée</Heading>
             <Text variant="small">La prop <Text as="span" variant="code">icon</Text> remplace l'icône par défaut.</Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Badge variant="info" icon={faStar}>Personnalisé</Badge>
             <Badge variant="warning" icon={faTriangleExclamation}>Avertissement</Badge>
             <Badge variant="success" icon={faRocket}>Succès</Badge>

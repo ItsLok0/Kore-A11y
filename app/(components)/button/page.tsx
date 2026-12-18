@@ -45,7 +45,7 @@ export default function ButtonDemoPage() {
               <Text as="span" variant="code">active</Text> et <Text as="span" variant="code">focus</Text>.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Button variant="primary">Primary</Button>
             <Button variant="secondary">Secondary</Button>
             <Button variant="danger">Danger</Button>
@@ -67,7 +67,7 @@ export default function ButtonDemoPage() {
               <Text as="span" variant="code">ButtonLink</Text>.
             </Text>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap items-center justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Button size="sm">Small</Button>
             <Button size="md">Medium</Button>
             <Button size="lg">Large</Button>
@@ -83,7 +83,7 @@ export default function ButtonDemoPage() {
               d'un texte visible ou d'un <Text as="span" variant="code">aria-label</Text> explicite.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Button variant="primary" iconLeft={faPaperPlane}>
               Envoyer
             </Button>
@@ -141,7 +141,7 @@ export default function ButtonDemoPage() {
               à 100% de son conteneur. Utile pour les formulaires mobiles.
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Button variant="primary" fullWidth>Connexion</Button>
             <Button variant="outline" fullWidth>Créer un compte</Button>
             <Button variant="secondary" fullWidth>Annuler</Button>

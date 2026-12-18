@@ -45,7 +45,7 @@ export default function CheckboxDemoPage() {
               cochée, avec description.
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Checkbox label="Option par défaut" />
             <Checkbox label="Option cochée par défaut" defaultChecked />
             <Checkbox
@@ -64,7 +64,7 @@ export default function CheckboxDemoPage() {
               La taille <Text as="span" variant="code">md</Text> est celle par défaut.
             </Text>
           </div>
-          <div className="flex flex-wrap items-center gap-8 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap items-center gap-8 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Checkbox label="Petit (sm)" size="sm" defaultChecked />
             <Checkbox label="Moyen (md)" size="md" defaultChecked />
             <Checkbox label="Grand (lg)" size="lg" defaultChecked />

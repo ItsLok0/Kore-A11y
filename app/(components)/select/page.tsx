@@ -41,7 +41,7 @@ export default function SelectPage() {
               celles de l’Input. La taille <Text as="span" variant="code">md</Text> est celle par défaut.
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Select label="Petit (sm)" size="sm" defaultValue="fr">{pays}</Select>
             <Select label="Standard (md)" size="md" defaultValue="be">{pays}</Select>
             <Select label="Grand (lg)" size="lg" defaultValue="ch">{pays}</Select>
@@ -125,7 +125,7 @@ export default function SelectPage() {
               leur <Text as="span" variant="code">label</Text> est annoncé par les lecteurs d’écran.
             </Text>
           </div>
-          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Select label="Ville" defaultValue="lyon">
               <optgroup label="France">
                 <option value="paris">Paris</option>

@@ -32,7 +32,7 @@ export default function TooltipPopoverDemo () {
                 </div>
     
                 {/* Placements */}
-                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                 <Text variant="caption" className="font-bold text-text-muted">Placements</Text>
                 <div className="flex flex-wrap items-center justify-center gap-4 py-8">
                     {(['top', 'bottom', 'left', 'right'] as const).map((placement) => (
@@ -46,7 +46,7 @@ export default function TooltipPopoverDemo () {
                 </div>
     
                 {/* Cas d'usage */}
-                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                 <Text variant="caption" className="font-bold text-text-muted">Cas d'usage</Text>
                 <div className="flex flex-wrap items-center gap-6">
     
@@ -98,7 +98,7 @@ export default function TooltipPopoverDemo () {
                 </div>
     
                 {/* Placements */}
-                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                 <Text variant="caption" className="font-bold text-text-muted">Placements</Text>
                 <div className="flex flex-wrap items-center justify-center gap-4 py-8">
                     {(['top', 'bottom', 'left', 'right'] as const).map((placement) => (
@@ -116,7 +116,7 @@ export default function TooltipPopoverDemo () {
                 </div>
     
                 {/* Cas d'usage — simple */}
-                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                 <Text variant="caption" className="font-bold text-text-muted">
                     Contenu simple — sans <Text as="span" variant="code">isDialog</Text>
                 </Text>
@@ -168,7 +168,7 @@ export default function TooltipPopoverDemo () {
                 </div>
     
                 {/* Cas d'usage — isDialog */}
-                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                <div className="flex flex-col gap-4 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                 <div className="space-y-1">
                     <Text variant="caption" className="font-bold text-text-muted">
                     Contenu complexe — avec <Text as="span" variant="code">isDialog</Text>

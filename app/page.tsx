@@ -243,7 +243,7 @@ export default function HomePage() {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6">
 
-                        <article className="flex flex-col gap-4 p-6 border border-dashed border-border-subtle rounded-2xl bg-bg-surface/50">
+                        <article className="flex flex-col gap-4 p-6 border border-dashed border-border-subtle rounded-2xl bg-bg-surface">
                             <Text variant="caption" className="text-primary font-bold">
                                 Phase 4 : Global UI
                             </Text>
@@ -254,7 +254,7 @@ export default function HomePage() {
                             </ul>
                         </article>
 
-                        <article className="flex flex-col gap-4 p-6 border border-dashed border-border-subtle rounded-2xl bg-bg-surface/50 sm:col-span-2 md:col-span-1">
+                        <article className="flex flex-col gap-4 p-6 border border-dashed border-border-subtle rounded-2xl bg-bg-surface sm:col-span-2 md:col-span-1">
                             <Text variant="caption" className="text-primary font-bold">
                                 Phase 5 : Audit et Qualité
                             </Text>

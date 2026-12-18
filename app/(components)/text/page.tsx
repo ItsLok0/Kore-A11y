@@ -32,7 +32,7 @@ export default function TypographyDemoPage() {
               de la balise HTML rendue.
             </Text>
           </div>
-          <div className="flex flex-col gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-col gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Heading as="span" level={1}>Heading Level 1</Heading>
             <Heading as="span" level={2}>Heading Level 2</Heading>
             <Heading as="span" level={3}>Heading Level 3</Heading>

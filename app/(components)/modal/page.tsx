@@ -39,7 +39,7 @@ export default function ModalPage() {
                             <Text as="span" variant="code">Échap</Text>, ou un clic sur le backdrop.
                         </Text>
                     </div>
-                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                         <BasicModalDemo />
                     </div>
                 </section>
@@ -54,7 +54,7 @@ export default function ModalPage() {
                             d'écran lisent le titre puis la description à l'ouverture.
                         </Text>
                     </div>
-                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                         <FormModalDemo />
                     </div>
                 </section>
@@ -70,7 +70,7 @@ export default function ModalPage() {
                             évite une validation accidentelle.
                         </Text>
                     </div>
-                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                         <ConfirmModalDemo />
                     </div>
                 </section>
@@ -85,7 +85,7 @@ export default function ModalPage() {
                             non-focusé en premier pour forcer une action consciente.
                         </Text>
                     </div>
-                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+                    <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
                         <DestructiveModalDemo />
                     </div>
                 </section>

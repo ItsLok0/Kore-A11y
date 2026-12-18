@@ -156,7 +156,7 @@ export default function TabDemoPage() {
               est défini via la prop <Text as="span" variant="code">isActive</Text>.
             </Text>
           </div>
-          <div className="rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Tab
               title="Formulaire de commande"
               titleLevel="h3"
@@ -176,7 +176,7 @@ export default function TabDemoPage() {
               documentation pour illustrer un usage référence.
             </Text>
           </div>
-          <div className="rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Tab
               title="Documentation du composant"
               titleLevel="h3"

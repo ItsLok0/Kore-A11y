@@ -33,7 +33,7 @@ export default function ToastPage() {
                 (pause au survol et au focus). L’erreur interrompt la lecture et reste jusqu’à sa fermeture.
               </Text>
             </div>
-            <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+            <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
               <ToastVariantsDemo />
             </div>
           </section>

@@ -40,7 +40,7 @@ export default function StatusIndicatorPage() {
               combine icône et label, jamais la couleur seule.
             </Text>
           </div>
-          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <StatusIndicator status="success" label="Succès" />
             <StatusIndicator status="danger" label="Erreur" />
             <StatusIndicator status="warning" label="Avertissement" />
@@ -105,7 +105,7 @@ export default function StatusIndicatorPage() {
               avec un lecteur d'écran actif.
             </Text>
           </div>
-          <div className="rounded-3xl border border-border-subtle bg-bg-subtle/30 p-6 sm:p-8">
+          <div className="rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <StatusCycleDemo />
           </div>
         </section>
