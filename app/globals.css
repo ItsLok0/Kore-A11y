@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* CSS de Font Awesome dans la couche « base » : les utilitaires Tailwind (hidden, w-[1em]…) restent prioritaires */
+@import "@fortawesome/fontawesome-svg-core/styles.css" layer(base);
 
 @theme {
     /* --- Primaire --- */
