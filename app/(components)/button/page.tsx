@@ -52,7 +52,7 @@ export default function ButtonDemoPage() {
             <Button variant="success">Success</Button>
             <Button variant="outline">Outline</Button>
             <Button variant="ghost">Ghost</Button>
-            <ButtonLink href="#button-variants" variant="link">Link</ButtonLink>
+            <ButtonLink href="/button#button-variants" variant="link">Link</ButtonLink>
           </div>
         </section>
 
@@ -170,10 +170,10 @@ export default function ButtonDemoPage() {
                 Variants disponibles
               </Text>
               <div className="flex flex-wrap gap-3">
-                <ButtonLink href="#buttonlink" variant="primary">Primary</ButtonLink>
-                <ButtonLink href="#buttonlink" variant="outline">Outline</ButtonLink>
-                <ButtonLink href="#buttonlink" variant="ghost">Ghost</ButtonLink>
-                <ButtonLink href="#buttonlink" variant="link">Link</ButtonLink>
+                <ButtonLink href="/button#buttonlink" variant="primary">Primary</ButtonLink>
+                <ButtonLink href="/button#buttonlink" variant="outline">Outline</ButtonLink>
+                <ButtonLink href="/button#buttonlink" variant="ghost">Ghost</ButtonLink>
+                <ButtonLink href="/button#buttonlink" variant="link">Link</ButtonLink>
               </div>
               <Text variant="small" className="text-text-muted">
                 Tous les variants de <Text as="span" variant="code">Button</Text>{' '}
@@ -187,11 +187,11 @@ export default function ButtonDemoPage() {
                 Navigation interne
               </Text>
               <div className="flex flex-wrap gap-3">
-                <ButtonLink href="#buttonlink" variant="outline" size="md">
+                <ButtonLink href="/button#buttonlink" variant="outline" size="md">
                   <FontAwesomeIcon icon={faHouse} aria-hidden="true" />
                   Début de la section
                 </ButtonLink>
-                <ButtonLink href="#button-vs-buttonlink" variant="ghost" size="md">
+                <ButtonLink href="/button#button-vs-buttonlink" variant="ghost" size="md">
                   <FontAwesomeIcon icon={faBookOpen} aria-hidden="true" />
                   Button vs ButtonLink
                 </ButtonLink>
@@ -239,13 +239,13 @@ export default function ButtonDemoPage() {
                 Tailles
               </Text>
               <div className="flex flex-wrap items-center gap-3">
-                <ButtonLink href="#buttonlink" variant="outline" size="sm">
+                <ButtonLink href="/button#buttonlink" variant="outline" size="sm">
                   Small
                 </ButtonLink>
-                <ButtonLink href="#buttonlink" variant="outline" size="md">
+                <ButtonLink href="/button#buttonlink" variant="outline" size="md">
                   Medium
                 </ButtonLink>
-                <ButtonLink href="#buttonlink" variant="outline" size="lg">
+                <ButtonLink href="/button#buttonlink" variant="outline" size="lg">
                   Large
                 </ButtonLink>
               </div>
@@ -287,10 +287,10 @@ export default function ButtonDemoPage() {
                 ✓ ButtonLink / Navigation
               </Text>
               <div className="flex flex-wrap gap-3">
-                <ButtonLink href="#button-vs-buttonlink" variant="primary" iconRight={faArrowRight}>
+                <ButtonLink href="/button#button-vs-buttonlink" variant="primary" iconRight={faArrowRight}>
                   Commencer
                 </ButtonLink>
-                <ButtonLink href="#button-vs-buttonlink" variant="link">
+                <ButtonLink href="/button#button-vs-buttonlink" variant="link">
                   En savoir plus
                 </ButtonLink>
               </div>
@@ -348,7 +348,7 @@ export default function ButtonDemoPage() {
                 >
                   Voir sur GitHub
                 </ButtonLink>
-                <ButtonLink href="#button-cas-usage" variant="outline" size="md" iconOnly={faHouse} ariaLabel="Début de la section"/>
+                <ButtonLink href="/button#button-cas-usage" variant="outline" size="md" iconOnly={faHouse} ariaLabel="Début de la section"/>
               </div>
             </div>
 

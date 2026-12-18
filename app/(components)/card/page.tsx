@@ -67,7 +67,7 @@ export default function CardDemoPage() {
           <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Introduction à l'accessibilité"
-              href="#card-interactive"
+              href="/card#card-interactive"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -77,7 +77,7 @@ export default function CardDemoPage() {
             </Card>
             <Card
               title="Guide RGAA 4.1"
-              href="#card-interactive"
+              href="/card#card-interactive"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -105,7 +105,7 @@ export default function CardDemoPage() {
             {/* Card avec bouton favoris */}
             <Card
               title="Bonnes pratiques WCAG 2.2"
-              href="#card-actions"
+              href="/card#card-actions"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -130,7 +130,7 @@ export default function CardDemoPage() {
             {/* Card avec bouton danger */}
             <Card
               title="Rapport d'audit automatisé"
-              href="#card-actions"
+              href="/card#card-actions"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5 transition-shadow duration-200 hover:shadow-md"
             >
               <Text variant="small" className="text-text-secondary">
@@ -173,7 +173,7 @@ export default function CardDemoPage() {
               <Card
                 key={level}
                 title={`Titre rendu en <${level}>`}
-                href="#card-niveaux"
+                href="/card#card-niveaux"
                 titleLevel={level}
                 className="rounded-lg border border-border-subtle bg-bg-surface p-4"
               >
@@ -202,7 +202,7 @@ export default function CardDemoPage() {
           <div className="flex flex-wrap justify-center gap-6 rounded-3xl border border-border-subtle bg-bg-surface p-6 sm:p-8">
             <Card
               title="Focusez ce titre avec Tab"
-              href="#card-focus"
+              href="/card#card-focus"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5"
             >
               <Text variant="small" className="text-text-secondary">
@@ -212,7 +212,7 @@ export default function CardDemoPage() {
             </Card>
             <Card
               title="Puis celui-ci"
-              href="#card-focus"
+              href="/card#card-focus"
               className="w-72 rounded-lg border border-border-subtle bg-bg-surface p-5"
             >
               <Text variant="small" className="text-text-secondary">
